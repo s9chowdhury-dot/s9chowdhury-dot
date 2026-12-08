@@ -8,8 +8,6 @@ What I'm working on
 
 @ XR Lab, UCSD — Parametric VR room generation pipeline using Infinigen Indoors, A-Frame, and a Gemini API front-end that translates natural language into validated room configurations for psychology researchers
 
-@ SCCN, UCSD — EEG/BCI pipeline in MATLAB/EEGLAB classifying neural markers of motor success from pre-stroke beta-band signals for a golf putting study
-
 @ Courtney Lab, UCSD Health — Built a Python + Flask automation tool that eliminated 5-6 hours of weekly manual clinical data entry for a VR-based nicotine addiction study
 
 @ ABCD Lab, UCSD — Contributing author on a manuscript applying ML to predict adolescent substance use outcomes from the NCANDA longitudinal dataset (10,000+ participants)
@@ -28,9 +26,6 @@ Stack
 
 Python · LangGraph · Gemini API · Flask · MATLAB · EEGLAB · A-Frame · Hugging Face · Gradio · Git
 
-Currently looking for
-
-Paid internships in AI/ML, neurotech, clinical AI, or applied AI engineering — summer and fall 2026
 
 📫 s9chowdhury@ucsd.edu · https://www.linkedin.com/in/samin-chowdhury-734435237/
 
